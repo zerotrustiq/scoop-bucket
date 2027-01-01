@@ -1,0 +1,31 @@
+{
+    "version": "0.1.1",
+    "description": "Shows what AI desktop apps sent off your machine",
+    "homepage": "https://github.com/zerotrustiq/umberwatch",
+    "license": {
+        "identifier": "PolyForm-Noncommercial-1.0.0",
+        "url": "https://github.com/zerotrustiq/umberwatch/blob/main/LICENSE"
+    },
+    "notes": [
+        "record --system needs the optional helper: unzip umberwatch-windows-system-helper.zip",
+        "from the release page into $dir"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/zerotrustiq/umberwatch/releases/download/v0.1.1/umberwatch-x86_64-pc-windows-msvc.exe#/umberwatch.exe",
+            "hash": "76e4efc5807e7378ad5e974505ef8145035e803a2fb7320aa860deca9c53c49c"
+        }
+    },
+    "bin": "umberwatch.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/zerotrustiq/umberwatch/releases/download/v$version/umberwatch-x86_64-pc-windows-msvc.exe#/umberwatch.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    }
+}

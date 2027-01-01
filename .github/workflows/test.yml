@@ -1,0 +1,16 @@
+name: test
+on: [push, workflow_dispatch]
+jobs:
+  install:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: |
+          Invoke-RestMethod -Uri https://get.scoop.sh -OutFile install.ps1
+          .\install.ps1 -RunAsAdmin
+          Join-Path (Resolve-Path ~).Path "scoop\shims" >> $env:GITHUB_PATH
+      - shell: pwsh
+        run: |
+          scoop install "$env:GITHUB_WORKSPACE\bucket\umberwatch.json"
+          umberwatch --version
