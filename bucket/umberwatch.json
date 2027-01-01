@@ -1,5 +1,5 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Shows what AI desktop apps sent off your machine",
     "homepage": "https://github.com/zerotrustiq/umberwatch",
     "license": {
@@ -12,8 +12,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zerotrustiq/umberwatch/releases/download/v0.1.1/umberwatch-x86_64-pc-windows-msvc.exe#/umberwatch.exe",
-            "hash": "76e4efc5807e7378ad5e974505ef8145035e803a2fb7320aa860deca9c53c49c"
+            "url": "https://github.com/zerotrustiq/umberwatch/releases/download/v0.1.2/umberwatch-x86_64-pc-windows-msvc.exe#/umberwatch.exe",
+            "hash": "d2ec9c5240fa7bc090d8f273c2f0ef36c37b30f0db3b3d1515494f2e63328376"
         }
     },
     "bin": "umberwatch.exe",
